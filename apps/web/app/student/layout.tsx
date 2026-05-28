@@ -101,7 +101,10 @@ export default function StudentLayout({
           >
             <span className="material-symbols-outlined text-2xl">menu</span>
           </button>
-          <span className="font-bold text-sm tracking-wide">LunaLib</span>
+          <div className="flex items-center space-x-2">
+            <img src="/luna.logo.png" alt="LunaLib Logo" className="h-6 w-auto object-contain" />
+            <span className="font-bold text-sm tracking-wide">LunaLib</span>
+          </div>
         </div>
         <div className="flex items-center space-x-2">
           <span className="font-medium text-xs truncate max-w-[120px]">{studentName}</span>
@@ -130,18 +133,12 @@ export default function StudentLayout({
         }`}
       >
         <div className="flex flex-col">
-          {/* Logo / Student Info */}
-          <div className="px-6 py-8 flex items-center justify-between border-b border-white/5">
+          {/* Logo */}
+          <div className="px-6 pt-8 pb-4 flex items-center justify-between">
             <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center font-bold overflow-hidden border">
-                {photoUrl ? (
-                  <img src={photoUrl} alt="Avatar" className="w-full h-full object-cover" />
-                ) : (
-                  studentName.charAt(0).toUpperCase()
-                )}
-              </div>
+              <img src="/luna.logo.png" alt="LunaLib Logo" className="h-8 w-auto object-contain" />
               <div>
-                <span className="font-bold text-white block text-sm leading-tight truncate w-32">{studentName}</span>
+                <span className="font-bold text-white block text-sm leading-tight">LunaLib</span>
                 <span className="text-[10px] text-on-primary-container">Student Portal</span>
               </div>
             </div>
@@ -152,6 +149,21 @@ export default function StudentLayout({
             >
               <span className="material-symbols-outlined text-xl">close</span>
             </button>
+          </div>
+
+          {/* Student Info */}
+          <div className="px-6 py-4 flex items-center space-x-3 border-b border-white/5">
+            <div className="w-10 h-10 rounded-full bg-secondary-fixed text-secondary flex items-center justify-center font-bold overflow-hidden border border-white/10">
+              {photoUrl ? (
+                <img src={photoUrl} alt="Avatar" className="w-full h-full object-cover" />
+              ) : (
+                studentName.charAt(0).toUpperCase()
+              )}
+            </div>
+            <div>
+              <span className="font-bold text-white block text-sm leading-tight truncate w-36">{studentName}</span>
+              <span className="text-[10px] text-on-primary-container">Active Student</span>
+            </div>
           </div>
 
           {/* Navigation links */}

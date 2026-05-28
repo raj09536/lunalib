@@ -94,9 +94,8 @@ export default function SignupPage() {
               </div>
             </div>
           </div>
-          {/* Absolute Bottom Left Branding */}
           <Link href="/" className="absolute bottom-12 left-12 flex items-center gap-sm">
-            <img src="/luna.logo.png" alt="LunaLib Logo" className="h-8 w-auto object-contain brightness-0 invert" />
+            <img src="/luna.logo.png" alt="LunaLib Logo" className="h-8 w-auto object-contain" />
             <span className="text-2xl font-bold text-white">LunaLib</span>
           </Link>
         </section>

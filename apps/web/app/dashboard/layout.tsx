@@ -134,7 +134,10 @@ export default function DashboardLayout({
           >
             <span className="material-symbols-outlined text-2xl">menu</span>
           </button>
-          <span className="font-bold text-sm tracking-wide">LunaLib</span>
+          <div className="flex items-center space-x-2">
+            <img src="/luna.logo.png" alt="LunaLib Logo" className="h-6 w-auto object-contain" />
+            <span className="font-bold text-sm tracking-wide">LunaLib</span>
+          </div>
         </div>
         <div className="flex items-center space-x-2">
           <span className="font-medium text-xs truncate max-w-[150px]">{libraryName}</span>

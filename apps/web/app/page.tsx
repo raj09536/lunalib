@@ -32,7 +32,7 @@ export default function LandingPage() {
         <div className="hidden md:flex gap-xl">
           <a className="font-medium text-secondary border-b-2 border-secondary pb-1" href="#features">Features</a>
           <a className="font-medium text-on-surface-variant hover:text-secondary transition-colors" href="#how-it-works">How it Works</a>
-          <a className="font-medium text-on-surface-variant hover:text-secondary transition-colors" href="#pricing">Pricing</a>
+          <Link className="font-medium text-on-surface-variant hover:text-secondary transition-colors" href="/pricing">Pricing</Link>
           <a className="font-medium text-on-surface-variant hover:text-secondary transition-colors" href="#testimonials">Testimonials</a>
         </div>
         <div className="flex items-center gap-md">
@@ -210,74 +210,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Pricing Section */}
-      <section id="pricing" className="py-xxl max-w-7xl mx-auto px-margin-desktop">
-        <div className="text-center mb-xxl">
-          <h2 className="text-3xl font-bold text-primary mb-md">Simple, Transparent Pricing</h2>
-          <p className="text-on-surface-variant">Start managing your library today. All plans include a 30-day free trial.</p>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
-          {/* Starter */}
-          <div className="p-xxl rounded-xl border border-outline-variant bg-white flex flex-col justify-between">
-            <div>
-              <h3 className="text-sm font-semibold text-on-surface-variant uppercase tracking-widest mb-sm">Starter</h3>
-              <div className="flex items-baseline gap-xs mb-lg">
-                <span className="text-4xl font-bold text-primary">₹299</span>
-                <span className="text-on-surface-variant text-sm">/mo</span>
-              </div>
-              <ul className="space-y-md mb-xxl">
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> Up to 30 seats</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> Core seat & shift grid</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> Student directory & onboarding</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> Basic check-in & reports</li>
-              </ul>
-            </div>
-            <Link href="/signup?plan=starter" className="w-full py-md border border-outline text-primary text-center rounded-lg font-semibold hover:bg-surface-container transition-colors">
-              Start Free Trial
-            </Link>
-          </div>
-          {/* Growth */}
-          <div className="p-xxl rounded-xl border-2 border-secondary bg-white flex flex-col justify-between relative shadow-lg transform md:scale-105 z-10">
-            <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-secondary text-on-secondary px-lg py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Most Popular</div>
-            <div>
-              <h3 className="text-sm font-semibold text-secondary uppercase tracking-widest mb-sm">Growth</h3>
-              <div className="flex items-baseline gap-xs mb-lg">
-                <span className="text-4xl font-bold text-primary">₹599</span>
-                <span className="text-on-surface-variant text-sm">/mo</span>
-              </div>
-              <ul className="space-y-md mb-xxl">
-                <li className="flex items-center gap-sm text-sm font-semibold"><span className="material-symbols-outlined text-secondary text-base">check</span> Up to 75 seats</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> Automated fee tracking & alerts</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> QR & GPS check-in system</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> WhatsApp payment reminders</li>
-              </ul>
-            </div>
-            <Link href="/signup?plan=growth" className="w-full py-md bg-secondary text-white text-center rounded-lg font-semibold hover:opacity-90 transition-opacity">
-              Start Free Trial
-            </Link>
-          </div>
-          {/* Pro */}
-          <div className="p-xxl rounded-xl border border-outline-variant bg-white flex flex-col justify-between">
-            <div>
-              <h3 className="text-sm font-semibold text-on-surface-variant uppercase tracking-widest mb-sm">Pro</h3>
-              <div className="flex items-baseline gap-xs mb-lg">
-                <span className="text-4xl font-bold text-primary">₹999</span>
-                <span className="text-on-surface-variant text-sm">/mo</span>
-              </div>
-              <ul className="space-y-md mb-xxl">
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> Up to 150 seats</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> All Growth plan features</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> Premium support & seat analytics</li>
-                <li className="flex items-center gap-sm text-sm"><span className="material-symbols-outlined text-secondary text-base">check</span> PDF receipt generation</li>
-              </ul>
-            </div>
-            <Link href="/signup?plan=pro" className="w-full py-md border border-outline text-primary text-center rounded-lg font-semibold hover:bg-surface-container transition-colors">
-              Start Free Trial
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* Final CTA */}
       <section className="py-xxl bg-primary text-on-primary text-center px-margin-mobile">
         <div className="max-w-3xl mx-auto space-y-lg">
@@ -287,9 +219,9 @@ export default function LandingPage() {
             <Link href="/signup" className="bg-secondary text-white px-xxl py-md rounded-lg font-semibold hover:scale-[1.05] transition-transform">
               Get Started Free
             </Link>
-            <a href="#pricing" className="border border-outline-variant text-white px-xxl py-md rounded-lg font-semibold hover:bg-white/10 transition-colors">
+            <Link href="/pricing" className="border border-outline-variant text-white px-xxl py-md rounded-lg font-semibold hover:bg-white/10 transition-colors">
               View Plans
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -297,7 +229,7 @@ export default function LandingPage() {
       {/* Footer */}
       <footer className="w-full py-xl px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-md bg-primary border-t border-outline-variant/10 text-white">
         <div className="flex items-center gap-sm">
-          <img src="/luna.logo.png" alt="LunaLib Logo" className="h-6 w-auto object-contain brightness-0 invert" />
+          <img src="/luna.logo.png" alt="LunaLib Logo" className="h-6 w-auto object-contain" />
           <span className="font-sans text-xl font-bold">LunaLib</span>
         </div>
         <div className="flex gap-xl flex-wrap justify-center">

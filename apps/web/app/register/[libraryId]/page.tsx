@@ -229,7 +229,7 @@ export default function StudentSelfRegistration() {
           </div>
           <div className="relative z-10">
             <Link href="/" className="flex items-center gap-2 mb-10">
-              <img src="/luna.logo.png" alt="LunaLib Logo" className="h-8 w-auto object-contain brightness-0 invert" />
+              <img src="/luna.logo.png" alt="LunaLib Logo" className="h-8 w-auto object-contain" />
               <span className="text-xl font-bold text-white tracking-wide">LunaLib</span>
             </Link>
             <h1 className="text-4xl font-extrabold leading-tight mb-6">Welcome to {libraryName || "our library"}.</h1>

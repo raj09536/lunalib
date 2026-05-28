@@ -57,8 +57,8 @@ export default function StudentLoginPage() {
   };
 
   return (
-    <div className="bg-background text-on-surface font-sans min-h-screen flex items-center justify-center overflow-hidden">
-      <main className="w-full h-screen flex flex-col md:flex-row bg-surface-container-lowest">
+    <div className="bg-background text-on-surface font-sans min-h-screen flex items-center justify-center">
+      <main className="w-full min-h-screen flex flex-col md:flex-row bg-surface-container-lowest">
         {/* Left Side: Login Form */}
         <section className="w-full md:w-[45%] xl:w-[40%] bg-surface flex flex-col justify-center px-margin-mobile md:px-margin-desktop py-xxl">
           <div className="max-w-md mx-auto w-full space-y-xl">

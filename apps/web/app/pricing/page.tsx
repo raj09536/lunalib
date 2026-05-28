@@ -125,7 +125,7 @@ export default function PricingPage() {
           </button>
           <span className={`text-sm font-semibold flex items-center gap-xs transition-colors ${billingCycle === "annually" ? "text-primary" : "text-on-surface-variant"}`}>
             Bill Annually
-            <span className="bg-green-150 text-green-700 text-[10px] font-bold px-sm py-0.5 rounded-full uppercase">
+            <span className="bg-green-100 text-green-700 text-[10px] font-bold px-sm py-0.5 rounded-full uppercase">
               Save 20%
             </span>
           </span>
@@ -204,7 +204,7 @@ export default function PricingPage() {
         <h2 className="text-2xl font-bold text-primary text-center mb-xl">Frequently Asked Questions</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-lg">
           {faqs.map((faq, i) => (
-            <div key={i} className="bg-white p-lg rounded-xl border border-outline-variant/30 shadow-xs space-y-sm">
+            <div key={i} className="bg-white p-lg rounded-xl border border-outline-variant/30 shadow-sm space-y-sm">
               <h3 className="font-bold text-primary text-sm flex items-center gap-xs">
                 <span className="material-symbols-outlined text-secondary text-base">help</span>
                 {faq.q}
